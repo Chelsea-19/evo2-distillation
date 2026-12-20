@@ -5,6 +5,10 @@ and Google Colab notebooks for validation-only Phase 4.5 development of
 “Uncertainty-Aware Distillation of Evo 2 for Genomic Region Prioritisation in
 *Acinetobacter baumannii*”. Large immutable data live in Google Drive.
 
+## Architecture
+
+![evo2-distillation Phase 4.5 Architecture](./docs/assets/architecture.svg)
+
 ## Safety boundary
 
 - Train on `development` only.

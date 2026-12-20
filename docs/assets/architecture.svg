@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 500" width="1140" height="500" role="img" aria-label="Evo2 Distillation Phase 4.5 Architecture">
+  <defs>
+    <marker id="ed-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#24345A"/>
+    </marker>
+    <marker id="ed-arr-olive" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3F6238"/>
+    </marker>
+
+    <style>
+      .ed-h { font-family: "Palatino Linotype", Georgia, serif; fill: #24345A; }
+      .ed-b { font-family: "Segoe UI", sans-serif; fill: #1F2937; }
+      .ed-m { font-family: "Segoe UI", sans-serif; fill: #4B5563; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+    </style>
+  </defs>
+
+  <!-- Warm Academic Linen Canvas -->
+  <rect x="2" y="2" width="1136" height="496" rx="12" fill="#FAF7F2" stroke="#D4CCC0" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1136" height="64" rx="12" fill="#24345A"/>
+  <rect x="2" y="52" width="1136" height="14" fill="#24345A"/>
+  <text x="28" y="30" font-family="'Palatino Linotype', Georgia, serif" font-size="20" font-weight="700" fill="#FAF7F2">evo2-distillation: Validation-Only Phase 4.5 Distillation &amp; Lock Architecture</text>
+  <text x="28" y="50" font-family="'Segoe UI', sans-serif" font-size="12" fill="#CBD5E1">Uncertainty-aware distillation of Evo 2 in A. baumannii with strict TEST-partition isolation</text>
+
+  <!-- Left: Frozen Teacher & Immutable Cache -->
+  <rect x="24" y="88" width="262" height="388" rx="8" fill="#FFFFFF" stroke="#24345A" stroke-width="1.6"/>
+  <rect x="24" y="88" width="262" height="28" rx="8" fill="#E8ECF4"/>
+  <rect x="24" y="106" width="262" height="10" fill="#E8ECF4"/>
+  <text x="38" y="107" class="ed-h" font-size="12.5" font-weight="700">1. Frozen Teacher &amp; Cache</text>
+
+  <rect x="38" y="130" width="234" height="84" rx="6" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1"/>
+  <text x="50" y="150" class="ed-b" font-size="11.5" font-weight="700">Google Drive Payload</text>
+  <text x="50" y="168" class="mono" font-size="10" fill="#24345A">frozen_fasta_v1.tar.gz</text>
+  <text x="50" y="185" class="ed-m" font-size="10">Immutable sequence token cache</text>
+  <text x="50" y="201" class="ed-m" font-size="9.5">Zero Evo 2 re-inference required</text>
+
+  <rect x="38" y="228" width="234" height="106" rx="6" fill="#EFF6FF" stroke="#24345A" stroke-width="1.3"/>
+  <text x="50" y="248" class="ed-b" font-size="11.5" font-weight="700" fill="#24345A">Development Split (Fit)</text>
+  <text x="50" y="266" class="ed-m" font-size="10">Fits student weights &amp; scalers</text>
+  <text x="50" y="284" class="mono" font-size="9.5" fill="#1E3A8A">notebooks/00_run_all_phase4_5</text>
+  <text x="50" y="302" class="mono" font-size="9.5" fill="#1E3A8A">scripts/run_phase4_5.py</text>
+  <text x="50" y="320" class="ed-m" font-size="9.5">Checkpoint sync + resume</text>
+
+  <rect x="38" y="348" width="234" height="112" rx="6" fill="#F0FDF4" stroke="#3F6238" stroke-width="1.3"/>
+  <text x="50" y="368" class="ed-b" font-size="11.5" font-weight="700" fill="#3F6238">Validation Split (Select)</text>
+  <text x="50" y="386" class="ed-m" font-size="10">Selects candidates &amp; variants</text>
+  <text x="50" y="404" class="ed-m" font-size="10">Lineage &amp; AURC bootstrap</text>
+  <text x="50" y="422" class="ed-m" font-size="10">Duplicate-free sensitivity</text>
+  <text x="50" y="442" class="mono" font-size="9.5" font-weight="700" fill="#3F6238">VALIDATION-ONLY SELECTION</text>
+
+  <!-- Center: Phase 4.5 Candidate Distillation & Lock Gate -->
+  <rect x="320" y="88" width="440" height="388" rx="8" fill="#FFFFFF" stroke="#3F6238" stroke-width="1.6"/>
+  <rect x="320" y="88" width="440" height="28" rx="8" fill="#EAF2E8"/>
+  <rect x="320" y="106" width="440" height="10" fill="#EAF2E8"/>
+  <text x="334" y="107" class="ed-h" font-size="12.5" font-weight="700" fill="#3F6238">2. Phase 4.5 Candidate Matrix &amp; Lock Gate</text>
+
+  <text x="336" y="138" class="ed-b" font-size="11" font-weight="700">Independent Candidate Switches (Off by Default)</text>
+  <g font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="600">
+    <rect x="336" y="148" width="196" height="34" rx="5" fill="#F4F7F4" stroke="#84A98C"/><text x="434" y="169" text-anchor="middle" fill="#2D4A28">Data Scaling</text>
+    <rect x="548" y="148" width="196" height="34" rx="5" fill="#F4F7F4" stroke="#84A98C"/><text x="646" y="169" text-anchor="middle" fill="#2D4A28">Capacity Scaling</text>
+    <rect x="336" y="192" width="196" height="34" rx="5" fill="#F4F7F4" stroke="#84A98C"/><text x="434" y="213" text-anchor="middle" fill="#2D4A28">Tail-Aware Training</text>
+    <rect x="548" y="192" width="196" height="34" rx="5" fill="#F4F7F4" stroke="#84A98C"/><text x="646" y="213" text-anchor="middle" fill="#2D4A28">Baseline Correction</text>
+  </g>
+
+  <rect x="336" y="242" width="408" height="80" rx="6" fill="#FAF7F2" stroke="#D4CCC0" stroke-width="1"/>
+  <text x="350" y="262" class="ed-b" font-size="11" font-weight="700">Validation Candidate Table &amp; Artifacts</text>
+  <text x="350" y="280" class="ed-m" font-size="10">Unique run dir: exact config, manifest, metrics, checkpoints</text>
+  <text x="350" y="298" class="mono" font-size="9.5" fill="#3F6238">src/evo2_distill/{data, models, losses, training, evaluation}</text>
+
+  <!-- Governance Lock Gate -->
+  <rect x="336" y="338" width="408" height="122" rx="6" fill="#FFFBEB" stroke="#B45309" stroke-width="1.8"/>
+  <text x="350" y="358" class="ed-h" font-size="12.5" font-weight="700" fill="#B45309">Explicit Governance Gate: final_student_v2.lock</text>
+  <text x="350" y="378" class="ed-m" font-size="10">Notebook 03 refuses to proceed without documented selection</text>
+  <text x="350" y="396" class="mono" font-size="9.5" fill="#78350F">Records: selected_run + metric + student_variant</text>
+  <text x="350" y="414" class="mono" font-size="9.5" fill="#78350F">         git_commit + final_config_hash</text>
+  <text x="350" y="442" class="ed-b" font-size="10" font-weight="700" fill="#92400E">Preserves tail-aware / baseline variant into ensemble</text>
+
+  <!-- Right-Top: Ensemble & Uncertainty Diagnostics -->
+  <rect x="794" y="88" width="322" height="198" rx="8" fill="#FFFFFF" stroke="#3F6238" stroke-width="1.6"/>
+  <rect x="794" y="88" width="322" height="28" rx="8" fill="#EAF2E8"/>
+  <rect x="794" y="106" width="322" height="10" fill="#EAF2E8"/>
+  <text x="808" y="107" class="ed-h" font-size="12.5" font-weight="700" fill="#3F6238">3. Validation Ensemble &amp; UQ</text>
+  <text x="808" y="138" class="ed-b" font-size="11" font-weight="700">Notebook 04 (Off by Default)</text>
+  <text x="808" y="158" class="ed-m" font-size="10">Validation-only ensemble aggregation</text>
+  <text x="808" y="176" class="ed-m" font-size="10">Uncertainty diagnostics &amp; AURC bootstrap</text>
+  <text x="808" y="194" class="ed-m" font-size="10">Lineage bootstrap &amp; duplicate-free check</text>
+  <text x="808" y="212" class="ed-m" font-size="10">Conditional conformal fallback</text>
+  <text x="808" y="240" class="mono" font-size="9.5" fill="#3F6238">src/evo2_distill/uncertainty/</text>
+  <text x="808" y="262" class="mono" font-size="9.5" font-weight="700" fill="#24345A">Status: Phase 4.5 Infrastructure Ready</text>
+
+  <!-- Right-Bottom: Hatched Sealed TEST Vault -->
+  <rect x="794" y="304" width="322" height="172" rx="8" fill="#FEF2F2" stroke="#7C2D12" stroke-width="2"/>
+  <rect x="794" y="304" width="322" height="172" rx="8" fill="#FEF2F2" stroke="#991B1B" stroke-width="2" stroke-dasharray="6 3"/>
+  <rect x="810" y="320" width="290" height="140" rx="6" fill="#FFFFFF" fill-opacity="0.94" stroke="#991B1B" stroke-width="1.2"/>
+  <text x="824" y="342" class="ed-h" font-size="13" font-weight="700" fill="#991B1B">SEALED TEST VAULT (LOCKED)</text>
+  <text x="824" y="364" class="mono" font-size="10.5" font-weight="700" fill="#7C2D12">44 assemblies | 353,552 windows</text>
+  <text x="824" y="384" class="ed-m" font-size="10">Dataset API hard-rejects test split</text>
+  <text x="824" y="402" class="mono" font-size="9.5" fill="#991B1B">run_phase4_5.py --split test -&gt; EXIT</text>
+  <text x="824" y="424" class="ed-m" font-size="9.5">Zero unlock path implemented in Phase 4.5</text>
+  <text x="824" y="444" class="mono" font-size="9.5" fill="#4B5563">Reserved for explicit Phase 5</text>
+
+  <!-- Arrows -->
+  <line x1="286" y1="282" x2="316" y2="282" stroke="#24345A" stroke-width="2" marker-end="url(#ed-arr)"/>
+  <line x1="286" y1="404" x2="316" y2="404" stroke="#3F6238" stroke-width="2" marker-end="url(#ed-arr-olive)"/>
+  <path d="M 760 398 L 777 398 L 777 187 L 790 187" fill="none" stroke="#3F6238" stroke-width="2" marker-end="url(#ed-arr-olive)"/>
+</svg>
